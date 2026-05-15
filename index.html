@@ -3,173 +3,284 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>compasso musical</title>
+    <title>Compasso Musical - Loja de Instrumentos Musicais</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family:'Segoe UI', Tahoma, Geneva,
+            Verdana, sans-serif;
+            background-color: #ffffff;
+            color: #333333;
+            line-height: 1.6;
+        }
+
+        h1, h2,h3 {
+            color: #1a1a1a;
+            margin-bottom: 1rem;
+        }
+
+        p {
+            margin-bottom: 1rem;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        ul {
+            list-style: none;
+        }
+
+        .cabecalhoPrincipal {
+            background-color: #ffffff;
+            padding: 1.5rem 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .nomeLogo {
+            font-size: 1.8rem;
+            font-weight: bold;
+            color: #d32f2f;
+        }
+
+        .ListaNavegacao {
+            display: flex;
+            gap: 2rem;
+        }
+
+        .linkNav {
+            font-weight: 600;
+            transition: color 0.3s ease;
+        }
+
+        .linkNav:hover {
+            color: #d32f2f;
+        }
+    </style>
 </head>
 <body>
-    <!--cabecario do site-->
-    ,<header id="header">
-    <div id="logo">
-        <h1>compasso musical</h1>
+<!-- Cabeçalho do Site -->
+<header id="header" class="cabecalhoPrincipal">
+    <div id="Logo">
+        <h1 class="nomeLogo">Compasso Musical</h1>
     </div>
-        <nav id="nav">
-            <ul>
-                <li><a href="#"></a>inicio</li>
-                <li><a href="#"></a>sobre</li>
-                <li><a href="#"></a>produtos</li>
-                <li><a href="#"></a>depoimentos</li>
-                <li><a href="#"></a>contato</li>
-            </ul>
-        </nav>
-    </header>
-    <!--conteudo principal-->
-    <main>
-        <section id="hero">
-            <h2>O som da sua vida começa aqui</h2>
+    <nav id="nav">
+        <ul class="ListaNavegacao">
+            <li>
+                <a href="#hero" class="linkNav">Início</a>
+            </li>
+            <li>
+                <a href="#sobre" class="linkNav">Sobre</a>
+            </li>
+            <li>
+                <a href="#produtos" class="linkNav">Produtos</a>
+            </li>
+            <li>
+                <a href="#depoimentos" class="linkNav">Depoimentos</a>
+            </li>
+            <li>
+                <a href="#contato" class="linkNav">Contato</a>
+            </li>
+        </ul>
+    </nav>
+</header>
+
+<!-- Conteúdo Principal -->
+<main>
+    <!--Seção hero-->
+    <section id="hero">
+    <h2>O Som da Sua Vida Começa Aqui!</h2>
+    <p>
+        Encontre as melhores marcas de bateria, guitarras, saxofones e 
+        teclados com condições imperdiveis
+    </p>
+    <img
+    src="https://images.unsplash.com/photo-1521547418549-6a31aad7c177" alt="Banda musical que está tocando 
+    com os instrumentos da Compasso Musical"
+    width="600"
+    >
+    </section>
+
+    <!--Seção sobre-->
+    <section id="sobre">
+        <h2>Sobre a Compasso Musical.</h2>
+        <p>
+            Nossa loja nasceu da paixão pela música. Nossa missão é entregar qualidade sonora 
+            tanto para quem está aprendendo os primeiros acordes quanto para músicos profissionais.
+        </p>
+        <ul>
+            <li>Todos os instrumentos são revisados por nossa equipe técnica.</li>
+        <li>Garantia estendida de fábrica.</li>
+        <li>Suporte e atendimento feito por músicos reais.</li>
+        </ul>
+    </section>
+    <!--Produtos-->
+    <section id="produtos">
+        <h2>Catálogo de instrumentos.</h2>
+
+        <article>
+            <h3>Guitarra Elétrica Stratocaster.</h3>
+            <img src="https://images.unsplash.com/photo-1564186763535-ebb21ef5277f" alt="Guitarra Elétrica Stratocaster"
+            width="300"
+        >
+        <p>
+            <strong>Marca:</strong> Fender
+        </p>
+        <p>Guitarra clássica de alta performancel, ideal para rock e blues.</p>
+        <p><em>Preço: R$ 3.500,00</em></p>
+        <a href="#">Adicionar ao Carrinho</a>
+        </article>
+
+        <article>
+            <h3>Bateria Acústica Profissonal.</h3>
+            <img src="https://images.unsplash.com/photo-1738236110252-9230405cd14f" alt="Bateria Acústica Profissonal"
+            width="300"
+        >
+        <p>
+            <strong>Marca:</strong> Pearl
+        </p>
+        <p>Kit com bumbo, caixa, tons, pratos, ferragens e pedal. Som incorpado.</p>
+        <p><em>Preço: R$ 2.500,00</em></p>
+        <a href="#">Adicionar ao Carrinho</a>
+        </article>
+    </section>
+
+    <!--Seção Depoimentos-->
+    <section id="depoimentos">
+        <h2>O que nossos clientes dizem</h2>
+        <blockquote>
             <p>
-                encontre as melhores marcas de bateria,guitarras,saxfones e tecladoscom condições impediveis
+                "A bateria chegou super rápido aqui em Cuiabá e perfeitamente embalada. O som 
+                é incrível."
             </p>
-            <img src="https://plus.unsplash.com/premium_photo-1681335986095-5a9585e77246?" alt="mulher sentada tocando guitarra" width="200" height="300">
-        </section>
-        <!--seção sobre-->
-        <section id="sobre">
-        <section id="sobre">
-            <h2>Sobre o Compasso Musical</h2>
+            <footer><cite>-enzo geovane</cite></footer>
+        </blockquote>
+        <br>
+        <blockquote>
             <p>
-                Nossa loja nasceu da paixão pela música. Nossa missão é entregar qualidade sonora tanto para quem está aprendendo os primeiros acordes quanto para músicos profissionais
+                "gostaria de dizer que fui muito bem atendido na loja."
             </p>
-            <ul>
-                <li>todos os intrumentos são revisados por nossa equipe tecnica</li>
-                <li>garantia estendida de fábrica</li>
-                <li>suporte e atendimento feito por musicas reais</li>
-            </ul>
-        </section>
-        <!--seção produtos-->
-        <section id="produtos">
-            <h2>Catálogo de Produtos</h2>
-            <article>
-                <h3>Guitarra Elétrica Fender Stratocaster</h3>
-                <img src="https://images.unsplash.com/photo-1564186763535-ebb21ef5277f?" alt="Guitarra Elétrica Fender Stratocaster azul" width="200">
-                <p>
-                    <strong>marca:</strong> Fender
-                </p>
-                <p>guitarra clássica de alta performance,ideal para rock e blues</p>
-                <p>preco: R$2.0000,00</p>
-                <a href="#">adicionar ao carrinho</a>
-            </article>
-        </section>
-        <!--seção depoimentos-->
-        <section id="depoimentos">
-            <h2>oque nossos clientes dizem</h2>
-            <blockquote>
-                <p>
-                    "comprei uma guitarra eletrica fender stratocaster e fiquei impressionado com a qualidade do som e o atendimento da equipe do compasso musical"
-                </p>
-                <cite>enzo geovane</cite>
-            </blockquote> <br>
-            <blockquote>
-                <p>
-                    "comprei a guitarra mas estava com um pequeno defeito,mas o suporte do compasso musical foi super atencioso e resolveu meu problema rapidamente"
-                </p>
-                <cite>adriano fisica 2026</cite>
-        </section>
-        <!--seção contato-->
-        <section id="contato">
-            <h2>fale conosco</h2>
+            <footer>- <cite>wamderson timoteo</cite></footer>
+        </blockquote>
+    </section>
+    <!--Seção Contato-->
+    <section id="contato">
+        <h2>Fale Conosco</h2>
+        <p>
+            Tem dúvidas sobre algum instrumento? Entre em contato com a nossa equipe ou venha nos visitar.
+        </p>
+        <address>
             <p>
-                tem duvidas sobre instrumento?mande uma mensagem ou venha nos visitar
+                <strong>Loja Física: </strong>shopping do camelõ
             </p>
-            <address>
-                <p>
-                    <strong>loja fisica:</strong> centro historico cuiaba - mt
-                </p>
-            </address>
-            <form action="#">
-                <label for="nome">Nome completo</label> <br>
-                    <input type="text" name="nome" id="nome" placeholder="Digita seu nome"> <br><br>
-                    <label for="email">e-mail</label>
-                    <br>
-                    <input type="email" name="email" id="email" placeholder="Digital seu e-mail"
-                    required>
-                    <br><br>
-                    <label for="departamento">departamento</label>
-                    <br>
-                    <select name="departamento" id="">departamento</select>
-                    <option value="vendas">vendas</option>
-                    <option value="Surporte">Surporte Técnicos</option>
-                    <option value="financeiro">financeiro</option>
-                    <option value="sugestão">sugestão</option>
-            </section>
-            <br><br>
-            <label for="mensagem">mensagem:</label>
+        </address>
+        <form action="#">
+            <label for="nome">Nome Completo:</label>
             <br>
-            <textarea name="mensagem" id="mensagem" placeholder="digite sua mensagem"></textarea>
+            <input type="text" name="nome" id="nome" placeholder="Digite seu nome"required>
             <br><br>
-            <button type="submit">enviar</button>
-            </form>
-        </section>
-    </main>
-    <!--rodape do site-->
+            <label for="email">E-mail</label>
+            <br>
+            <input type="email" name="email" id="email" placeholder="Digite seu e-mail"required>
+            <br><br>
+            <label for="departamento">Departamento</label>
+            <br>
+            <select name="departamento" id="departamento">
+                <option value="vendas">vendas</option>
+                <option value="suporte">Suporte Técnico</option>
+                <option value="financeiro">Financeiro</option>
+                <option value="susgestão">Sugestões</option>
+            </select>
+            <br><br>
+            <label for="mensagem">Mensagem</label>
+            <br>
+            <textarea name="mensagem" id="mensagem" rows="10"></textarea>
+            <br><br>
+            <button type="submit">Enviar Mensagem</button>
+        </form>
+    </section>
+</main>
+
+
+<!-- Rodapé do Site-->
 <footer id="footer">
     <div>
-        <h2>compasso musical</h2>
-        <p>
-            desde 2026 conectando pessoas atravez da musica
-        </p>
+        <h2>Compasso Muical</h2>
+        <p>Desde 2026 conectando pessoas atrevés da musica</p>
     </div>
-    <nav>
-        <h3>Mapa de site</h3>
-        <ul>
-                <li><a href="#"></a>inicio</li>
-                <li><a href="#"></a>sobre</li>
-                <li><a href="#"></a>produtos</li>
-                <li><a href="#"></a>depoimentos</li>
-                <li><a href="#"></a>contato</li>
+    
+<nav>
+<ul>
+            <li>
+                <a href="#">Início</a>
+            </li>
+            <li>
+                <a href="#">Sobre</a>
+            </li>
+            <li>
+                <a href="#">Produtos</a>
+            </li>
+            <li>
+                <a href="#">Depoimentos</a>
+            </li>
+            <li>
+                <a href="#">Contato</a>
+            </li>
         </ul>
     </nav>
 
     <nav>
-        <h3>informações</h3>
+        <h3>Informações</h3>
         <ul>
-            <li>
-                <a href="#">termos de uso</a>
-            </li>
-            <li>
-                <a href="#">politica de privacidade</a>
-            </li>
-            <li>
-                <a href="#">trocas e devolução</a>
-            </li>
+        <li>
+            <a href="#">termos de uso</a>
+        </li>
+        <li>
+            <a href="#">politica de privacidade</a>
+        </li>
+        <li>
+            <a href="#">trocas e devoluções</a>
+        </li>
         </ul>
     </nav>
 
     <div>
         <h3>Siga-nos</h3>
-            <a href="a">
-                    <img src="tik-tok.png" alt="imagem do tik-tok"
-                    width="30"
-                    height="30">
+        <div>
+            <a href="#">
+                <img src="instagram.png" alt="Imagem do Instagram" width="30">
             </a>
-                <img src="whatsapp.png" alt="imagem do whatsapp"
-                width="30"
-                height="30">
+            <a href="#">
+                <img src="facebook.png" alt="Imagem do facebook" width="30">
+            </a>
+            <a href="#">
+                <img src="whatsapp.png" alt="Imagem do Whatsapp" width="30">
+            </a>
+        </div>
+    </div>
+    
+    <div>
+        <h3>Newsletter</h3>
+        <p>
+            Receba promoções exclusivas no seu e-mail:
+        </p>
+        <form>
+            <input type="email" name="email" id="email" placeholder="Digite seu e-mail">
+            <button type="submit">Assinar</button>
+        </form>
     </div>
 
     <div>
-        <h3>newsletter</h3>
         <p>
-            receba promoções exclusivas no seu email
-        </p>
-        <form>
-            <input type="email"
-            name="email"
-            id="email"
-            placeholder="digite seu email">
-            <button type="submit">assinar</button>
-        </form>
-    </div>
-    <div>
-        <p>
-            copyright &copy; 2026 compasso musical - todos os diretos reservados.site desenvolvido por paulo vitor
+            Copyrigth &copy; 2026 Compasso Musical - Todos os Direitos Reservados. Site
+        Desenvolvido por paulo vitor
         </p>
     </div>
 </footer>
