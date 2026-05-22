@@ -76,6 +76,27 @@
             background-color: #a71c1c;
             color: #ffffff;
         }
+        .container{
+            padding: 4rem 5%;
+        }
+        .titulosecao{
+            text-align: center;
+            font-size: 2.5rem;
+            margin-bottom: 2rem;
+        }
+        .gradeProdutos{
+            display: flex;
+            gap: 2rem;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+        .cartaoProduto{
+            background-color: #ffffff;
+            border-radius: 8px;
+            padding: 1.5rem;
+            width: 300px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3)
+        }
     </style>
 </head>
 <body>
@@ -125,47 +146,50 @@
     </section>
 
     <!--Seção sobre-->
-    <section id="sobre">
-        <h2>Sobre a Compasso Musical.</h2>
-        <p>
-            Nossa loja nasceu da paixão pela música. Nossa missão é entregar qualidade sonora 
-            tanto para quem está aprendendo os primeiros acordes quanto para músicos profissionais.
-        </p>
-        <ul>
-            <li>Todos os instrumentos são revisados por nossa equipe técnica.</li>
-        <li>Garantia estendida de fábrica.</li>
-        <li>Suporte e atendimento feito por músicos reais.</li>
-        </ul>
+    <section id="sobre" class="container">
+        <h2 class="titulosecao">Sobre a Compasso Musical.</h2>
+        <div style="max-width: 800px; margin: 0 auto; text-align: 1rem;">
+            <p>
+                Nossa loja nasceu da paixão pela música. Nossa missão é entregar qualidade sonora 
+                tanto para quem está aprendendo os primeiros acordes quanto para músicos profissionais.
+            </p>
+            <ul class="text-align: left; display: inline-block; margin-top:1rem">
+                <li style="margin-bottom: 0.5%;">Todos os instrumentos são revisados por nossa equipe técnica.</li>
+                <li style="margin-bottom: 0.5%;">Garantia estendida de fábrica.</li>
+                <li style="margin-bottom: 0.5%;">Suporte e atendimento feito por músicos reais.</li>
+            </ul>
+        </div>
     </section>
     <!--Produtos-->
-    <section id="produtos">
-        <h2>Catálogo de instrumentos.</h2>
-
-        <article>
-            <h3>Guitarra Elétrica Stratocaster.</h3>
-            <img src="https://images.unsplash.com/photo-1564186763535-ebb21ef5277f" alt="Guitarra Elétrica Stratocaster"
-            width="300"
-        >
-        <p>
-            <strong>Marca:</strong> Fender
-        </p>
-        <p>Guitarra clássica de alta performancel, ideal para rock e blues.</p>
-        <p><em>Preço: R$ 3.500,00</em></p>
-        <a href="#">Adicionar ao Carrinho</a>
-        </article>
-
-        <article>
-            <h3>Bateria Acústica Profissonal.</h3>
-            <img src="https://images.unsplash.com/photo-1738236110252-9230405cd14f" alt="Bateria Acústica Profissonal"
-            width="300"
-        >
-        <p>
-            <strong>Marca:</strong> Pearl
-        </p>
-        <p>Kit com bumbo, caixa, tons, pratos, ferragens e pedal. Som incorpado.</p>
-        <p><em>Preço: R$ 2.500,00</em></p>
-        <a href="#">Adicionar ao Carrinho</a>
-        </article>
+    <section id="produtos" class="container" style="background-color: #eeeeee;">
+        <h2 class="titulosecao">Catálogo de instrumentos.</h2>
+        <div class="gradeProdutos">
+            <article class="cartaoProdutos">
+                <h3 class="nomeProduto">Guitarra Elétrica Stratocaster.</h3>
+                <img src="https://images.unsplash.com/photo-1564186763535-ebb21ef5277f" alt="Guitarra Elétrica Stratocaster"
+                width="300"
+            >
+            <p>
+                <strong>Marca:</strong> Fender
+            </p>
+            <p>Guitarra clássica de alta performancel, ideal para rock e blues.</p>
+            <p><em>Preço: R$ 3.500,00</em></p>
+            <a href="#">Adicionar ao Carrinho</a>
+            </article>
+    
+            <article>
+                <h3>Bateria Acústica Profissonal.</h3>
+                <img src="https://images.unsplash.com/photo-1738236110252-9230405cd14f" alt="Bateria Acústica Profissonal"
+                width="300"
+            >
+            <p>
+                <strong>Marca:</strong> Pearl
+            </p>
+            <p>Kit com bumbo, caixa, tons, pratos, ferragens e pedal. Som incorpado.</p>
+            <p><em>Preço: R$ 2.500,00</em></p>
+            <a href="#">Adicionar ao Carrinho</a>
+            </article>
+        </div>
     </section>
 
     <!--Seção Depoimentos-->
@@ -271,13 +295,13 @@
         <h3>Siga-nos</h3>
         <div>
             <a href="#">
-                <img src="instagram.png" alt="Imagem do Instagram" width="30">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/9/95/Instagram_logo_2022.svg" alt="Imagem do Instagram" width="120">
             </a>
             <a href="#">
-                <img src="facebook.png" alt="Imagem do facebook" width="30">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/c/cd/Facebook_logo_%28square%29.png" alt="Imagem do facebook" width="120">
             </a>
             <a href="#">
-                <img src="whatsapp.png" alt="Imagem do Whatsapp" width="30">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQmductGj2j9fClpopyWNyeb0VWKwrBRNcKjA&s" alt="Imagem do Whatsapp" width="120">
             </a>
         </div>
     </div>
