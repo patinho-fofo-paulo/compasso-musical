@@ -1,345 +1,361 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Compasso Musical - Loja de Instrumentos Musicais</title>
     <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
-        body {
-            font-family:'Segoe UI', Tahoma, Geneva,
-            Verdana, sans-serif;
-            background-color: #ffffff;
-            color: #333333;
-            line-height: 1.6;
-        }
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+      body {
+        font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+        background-color: #ffffff;
+        color: #333333;
+        line-height: 1.6;
+      }
 
-        h1, h2,h3 {
-            color: #1a1a1a;
-            margin-bottom: 1rem;
-        }
+      h1,h2,h3 {
+        color: #1a1a1a;
+        margin-bottom: 1rem;
+    }
 
-        p {
-            margin-bottom: 1rem;
-        }
+      p {
+        margin-bottom: 1rem;
+    }
+      a 
+      {
+        text-decoration: none;
+        color: inherit;
+    }
 
-        a {
-            text-decoration: none;
-            color: inherit;
-        }
+      ul {
+        list-style: none;
+    }
 
-        ul {
-            list-style: none;
-        }
+      .cabecalhoPrincipal {
+        background-color: #ffffff;
+        padding: 1.5rem 5%;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
 
-        .cabecalhoPrincipal {
-            background-color: #ffffff;
-            padding: 1.5rem 5%;
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-        }
+      .nomeLogo {
+        font-size: 1.8rem;
+        font-weight: bold;
+        color: #d32f2f;
+    }
 
-        .nomeLogo {
-            font-size: 1.8rem;
-            font-weight: bold;
-            color: #d32f2f;
-        }
+      .ListaNavegacao {
+        display: flex;
+        gap: 2rem;
+    }
 
-        .ListaNavegacao {
-            display: flex;
-            gap: 2rem;
-        }
+      .linkNav {
+        font-weight: 600;
+        transition: color 0.3s ease;
+    }
 
-        .linkNav {
-            font-weight: 600;
-            transition: color 0.3s ease;
-        }
-
-        .linkNav:hover {
-            color: #d32f2f;
-        }
-
-        .botaoPrincipal {
+      .linkNav:hover {
+        color: #d32f2f;
+    }
+      .botaoPrincipal {
         display: inline-block;
         background-color: #d32f2f;
-        color:aliceblue;
-        padding:0.8rem 1.5rem;
+        color: #ffffff;
+        padding: 0.8rem 1.5rem;
         border-radius: 4px;
-        font-weight: 1rem;
-        }
-        
-        .botaoPrincipal:hover {
-            background-color: #9c1313;
-            color: #ffffff;
-        }
-        .container {
-            padding: 4rem 5%;
-        }
+        font-weight: bold;
+        margin-top: 1rem;
+    }
 
-        .tituloSecao {
-            text-align: center;
-            font-size: 2.5rem;
-            margin-bottom: 2rem;
-        }
+      .botaoPrincipal:hover {
+        background-color: #b71c1c;
+        color: #ffffff;
+    }
+      .container {
+        padding: 4rem 5%;
+    }
 
-        .gradeProdutos {
-            display: flex;
-            gap: 2rem;
-            justify-content: center;
-            flex-wrap: wrap
-        }
+      .tituloSecao {
+        text-align: center;
+        font-size: 2.5rem;
+        margin-bottom: 2rem;
+    }
 
-        .cartaoProduto {
-            background-color: #ffffff;
-            border-radius: 8px;
-            padding: 1.5rem;
-            max-width: 500px;
-            box-shadow: 0 10px 10px rgba(0, 0, 0, 0.3);
-            text-align: center;
-            transition: tranform 0.3s ease;
-        }
+      .gradeProdutos{
+        display: flex;
+        gap: 4rem;
+        justify-content: center;
+        flex-wrap: wrap;
+    }
 
-        .cartaoProduto:hover {
-            transform: translateY(-5px);
-        }
-
-            
+      .cartaoProduto{
+        background-color: #ffffff;
+        border-radius: 8px;
+        padding: 1.5rem;
+        width: 400px;
+        box-shadow: 0 8px 15px rgba(0, 0, 0, 0.3);
+        text-align: center;
+        transition: transform 0.3s ease;
+    }
+      .cartaoProduto :hover{
+        transform: translateY(-5px);
+    }
     </style>
-</head>
-<body>
-<!-- Cabeçalho do Site -->
-<header id="header" class="cabecalhoPrincipal">
-    <div id="Logo">
+  </head>
+  <body>
+    <!-- Cabeçalho do Site -->
+    <header id="header" class="cabecalhoPrincipal">
+      <div id="Logo">
         <h1 class="nomeLogo">Compasso Musical</h1>
-    </div>
-    <nav id="nav">
+      </div>
+      <nav id="nav">
         <ul class="ListaNavegacao">
-            <li>
-                <a href="#hero" class="linkNav">Início</a>
-            </li>
-            <li>
-                <a href="#sobre" class="linkNav">Sobre</a>
-            </li>
-            <li>
-                <a href="#produtos" class="linkNav">Produtos</a>
-            </li>
-            <li>
-                <a href="#depoimentos" class="linkNav">Depoimentos</a>
-            </li>
-            <li>
-                <a href="#contato" class="linkNav">Contato</a>
-            </li>
+          <li>
+            <a href="#hero" class="linkNav">Início</a>
+          </li>
+          <li>
+            <a href="#sobre" class="linkNav">Sobre</a>
+          </li>
+          <li>
+            <a href="#produtos" class="linkNav">Produtos</a>
+          </li>
+          <li>
+            <a href="#depoimentos" class="linkNav">Depoimentos</a>
+          </li>
+          <li>
+            <a href="#contato" class="linkNav">Contato</a>
+          </li>
         </ul>
-    </nav>
-</header>
+      </nav>
+    </header>
 
-<!-- Conteúdo Principal -->
-<main>
-    <!--Seção hero-->
-    <section id="hero" class="class=" style="background-color: #eeeeee; text-align: center; padding: 5rem 2rem;
-    border-bottom: 4px solid #3588d0; ">
-    <h2 tyle="font-size: 3rem;">O Som da Sua Vida Começa Aqui!</h2>
-    <p style="font-size: 1.2rem; max-width: 600px; margin: 0 auto 2rem auto;">
-        Encontre as melhores marcas de bateria, guitarras, saxofones e
-        teclados com condições imperdiveis
-    </p>
-    <img
-    src="https://images.unsplash.com/photo-1521547418549-6a31aad7c177" alt="Banda musical que está tocando 
-    com os instrumentos da Compasso Musical"
-    width="600"
-    style=" border-radius: 12px; box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3);">
-    <br><br>
-    <a href="#" class="botaoPrincipal" style="font-size: 1.2rem; padding: 1rem 2rem;">ver nossas ofertas</a>
-    </section>
-
-    <!--Seção sobre-->
-    <section id="sobre" class="container">
+    <!-- Conteúdo Principal -->
+    <main>
+      <!--Seção hero-->
+      <section
+        id="hero"
+        class="secaoHero"
+        style="background-color: #eceff1;
+          text-align: center;
+          padding: 5rem 2rem;
+          border-bottom: 4px solid #d32f2f;">
+        <h2 style="font-size:3rem;color: black">O som da Sua Vida Começa Aqui!</h2>
+        <p style="font-size: 1.2rem;max-width: 600px;margin: 0 auto 2rem auto;">
+          Encontre as melhores marcas de bateria, guitarras, saxofones e
+          teclados com condições imperdiveis
+        </p>
+        <img
+          src="https://akamai.sscdn.co/gcs/cifra-blog/pt/wp-content/uploads/2019/07/78f6b91-banda-de-musicos.jpg"
+          alt="Banda musical que está tocando 
+        com os instrumentos da Compasso Musical"
+          width="600"
+          style="border-radius: 12px;box-shadow: 0 10px 20px rgba(0, 0, 0, 0.5);"/> <br><br>
+        <br> <a href="#"class="botaoPrincipal"style="font-size: 1.2em; padding: 1rem 2rem">ver nossas ofertas</a>
+      </section>
+      <!--Seção sobre-->
+      <section id="sobre" class="container">
         <h2 class="tituloSecao">Sobre a Compasso Musical.</h2>
-        <div style="max-width: 800px; margin: 0 auto; text-align: center;">
+        <div style="max-width: 800px;margin: 0 auto;text-align: center;">
             <p>
-                Nossa loja nasceu da paixão pela música. Nossa missão é entregar qualidade sonora
-                tanto para quem está aprendendo os primeiros acordes quanto para músicos profissionais.
+              Nossa loja nasceu da paixão pela música. Nossa missão é entregar
+              qualidade sonora tanto para quem está aprendendo os primeiros acordes
+              quanto para músicos profissionais.
             </p>
-            <ul style="text-align: left; display: inline-inblock; margin-top: 1rem;">
-                <li style="margin-bottom: 0.5rem;">Todos os instrumentos são revisados por nossa equipe técnica.</li>
-                <li style="margin-bottom: 0.5rem;">Garantia estendida de fábrica.</li>
-                <li style="margin-bottom: 0.5rem;">Suporte e atendimento feito por músicos reais.</li>
-            </ul>
+            <ul style="text-align: left; display: inline-block; margin-top: 1rem">
+              <li style="margin-bottom: 0.5rem">Todos os instrumentos são revisados por nossa equipe técnica.</li>
+              <li style="margin-bottom: 0.5rem">Garantia estendida de fábrica.</li>
+              <li style="margin-bottom: 0.5rem">Suporte e atendimento feito por músicos reais.</li>
         </div>
-    </section>
-
-    <!--Produtos-->
-    <section id="produtos" class="container" style="background-color: #eeeeee;">
+        </ul>
+      </section>
+      <!--Produtos-->
+      <section id="produtos"  class="container" style="background-color: #eeeeee;">
         <h2 class="tituloSecao">Catálogo de instrumentos.</h2>
         <div class="gradeProdutos">
             <article class="cartaoProduto">
-                <h3 class="nomeProduto">Guitarra Elétrica Stratocaster.</h3>
-                <img src="https://images.unsplash.com/photo-1564186763535-ebb21ef5277f" alt="Guitarra Elétrica Stratocaster"
+              <h3 class="nomeProduto">Guitarra Elétrica Stratocaster.</h3>
+              <img
+                src="https://images.unsplash.com/photo-1649814111291-3a0a0985dff5?q=80&w=735&auto=f
+                ormat&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+                alt="Guitarra Eletrica StratoCaster"
                 width="300"
                 style="border-radius: 4px;
-                margin-bottom: 1rem;"
-                />
-            <p>
-                <strong>Marca:</strong> Fender
-            </p>
-            <p>Guitarra clássica de alta performancel, ideal para rock e blues.</p>
-            <p style="color: #d32f2f; font-weight: bold; font-size: 1.2rem;"><em>Preço: R$ 3.500,00</em></p>
-            <a href="#" class="botaoPrincipal">Adicionar ao Carrinho</a>
+                margin: bottom 1rem ;"
+              />
+              <p><strong>Marca:</strong> Fender</p>
+              <p>
+                Guitarra clássica de alta performancel, ideal para rock e blues.
+              </p>
+              <p style="color: #d32f2f;font-weight: bold;font-size: 1.2rem;"><em>Preço: R$ 3.500,00</em></p>
+              <a href="#" class="botaoPrincipal">Adicionar ao Carrinho</a>
             </article>
-    
             <article class="cartaoProduto">
-                <h3 class="nomeProduto">Bateria Acústica Profissonal.</h3>
-                <img src="https://images.unsplash.com/photo-1738236110252-9230405cd14f" alt="Bateria Acústica Profissonal"
+              <h3 class="nomeProduto">Bateria Acústica Profissonal roxa e preta.</h3>
+              <img
+                src="https://images.unsplash.com/photo-1568153354382-6bcd1d46568b?q=80&w=1332
+                &auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8
+                fHx8fA%3D%3D"
+                alt="Bateria Acústica Profissonal"
                 width="300"
-                 style="border-radius: 4px;
-                margin-bottom: 1rem;"
-            >
-            <p>
-                <strong>Marca:</strong> Pearl
-            </p>
-            <p>Kit com bumbo, caixa, tons, pratos, ferragens e pedal. Som incorpado.</p>
-            <p style="color: #d32f2f; font-weight: bold; font-size: 1.2rem;"><em>Preço: R$ 25.000,00</em></p>
-            <a href="#" class="botaoPrincipal">Adicionar ao Carrinho</a>
+                style="border-radius:4px ;margin-bottom: 1rem;"
+              />
+              <p><strong>Marca:</strong> Pearl</p>
+              <p>
+                Kit com bumbo, caixa, tons, pratos, ferragens e pedal. Som
+                incorpado.
+              </p>
+              <p><em>Preço: R$ 25.000,00</em></p>
+              <a href="#" class="botaoPrincipal">Adicionar ao Carrinho</a>
             </article>
         </div>
-    </section>
-
-<!---Seção depoimentos-->
-            <section id="depoimentos" class="container">
-                <h2 class="tituloSecao">O que nossos Clientes Dizes</h2>
-                <blockquote style="background: #ffffff; padding: 2rem; border-left: 5px solid #d32f2f;box-shadow: 0 2px 5px rgba(0, 0, 0, 0.3);">
-            <p>
-                "A bateria chegou super rápido aqui em Cuiabá e perfeitamente embalada. O som 
-                é incrível."
-            </p>
-            <footer style="margin-top: 1rem; font-weight: bold";><cite>-eliel</cite></footer>
+      </section>
+      <!--Seção Depoimentos-->
+      <section id="depoimentos" class="container">
+        <h2 class="tituloSecao">O que nossos clientes dizem</h2>
+        <blockquote style="background: #ffffff; padding: 2rem;border-left:5px solid #d32f2f;box-shadow: 0 2px rgba(0, 0, 0, 0.3);">
+          <p style="font-style: italic;">
+            "A bateria chegou super rápido aqui em Cuiabá e perfeitamente
+            embalada. O som é incrível."
+          </p>
+          <footer style="margin-top: 1rem;font-weight: bold;"><cite>- Enzo Geovane</cite></footer>
         </blockquote>
-        <br>
-        <blockquote style="background: #ffffff; padding: 2rem; border-left: 5px solid #d32f2f;box-shadow: 0 2px 5px rgba(0, 0, 0, 0.3);">
-            <p>
-                "Gostaria de formalizar o recebimento da guitarra, adquirida recentemente em seu estabelecimento.É com satisfação que informo que o instrumento foi entregue em perfeitas condições, apresentando integridade estrutural e estética impecáveis
-            </p>
-            <footer style="margin-top: 1rem; font-weight: bold";>-<cite>Ricardo</cite></footer>
+        <br />
+        <blockquote style="background: #ffffff; padding: 2rem;border-left:5px solid #d32f2f;box-shadow: 0 2px rgba(0, 0, 0, 0.3);">
+          <p style="font-style: italic;">
+            "Gostaria de formalizar o recebimento da guitarra, adquirida
+            recentemente em seu estabelecimento.É com satisfação que informo que
+            o instrumento foi entregue em perfeitas condições, apresentando
+            integridade estrutural e estética impecáveis."
+          </p>
+          <footer style="margin-top: 1rem;font-weight: bold;">- <cite>Caleb</cite></footer>
         </blockquote>
-    </section>
-    <!--Seção Contato-->
-    <section id="contato">
-        <h2>Fale Conosco</h2>
-        <p>
-            Tem dúvidas sobre algum instrumento? Entre em contato com a nossa equipe ou venha nos visitar.
-        </p>
-        <address>
-            <p>
-                <strong>Loja Física: </strong>Jardim Itália, Cuiabá - MT
-            </p>
-        </address>
-        <form action="#">
-            <label for="nome">Nome Completo:</label>
-            <br>
-            <input type="text" name="nome" id="nome" placeholder="Digite seu nome"required>
-            <br><br>
-            <label for="email">E-mail</label>
-            <br>
-            <input type="email" name="email" id="email" placeholder="Digite seu e-mail"required>
-            <br><br>
-            <label for="departamento">Departamento</label>
-            <br>
-            <select name="departamento" id="departamento">
-                <option value="vendas">vendas</option>
-                <option value="suporte">Suporte Técnico</option>
-                <option value="financeiro">Financeiro</option>
-                <option value="susgestão">Sugestões</option>
+      </section>
+      <!--Seção Contato-->
+      <section id="contato" class="container" style="background-color: #eceff1;">
+        <h2 class="tituloSecao">Fale Conosco</h2>
+        <div style="max-width: 600;margin: 0 auto;background: #ffffff;padding: 2rem;border-radius: 8px;box-shadow: 0 4px 10px rgba(0, 0, 0, 0.5);">
+          <p style="text-align: center;margin-bottom: 2rem;">
+            Tem dúvidas sobre algum instrumento? Entre em contato com a nossa
+            equipe ou venha nos visitar.
+          </p>
+          <address style="text-align: center;margin-bottom: 2rem;font-style: normal;">
+            <p><strong>Loja Física: </strong>Jardim Itália, Cuiabá - MT</p>
+          </address>
+          <form action="#">
+            <label for="nome" style="font-weight: bold;">Nome Completo:</label>
+            <input
+              type="text"
+              name="nome"
+              id="nome"
+              placeholder="Digite seu nome"
+              required
+              style="width: 100%;padding: 0.8rem;margin: 0.5rem 0 1.5rem 0;border:1px solid #cccccc;border-radius: 4px;"
+            />
+            
+            <label for="email" style="font-weight: bold;">E-mail</label>
+            <input
+              type="email"
+              name="email"
+              id="email"
+              placeholder="Digite seu e-mail"
+              required
+              style="width: 100%;padding: 0.8rem;margin: 0.5rem 0 1.5rem 0;border:1px solid #cccccc;border-radius: 4px;"
+            />
+            <label for="departamento" style="font-weight: bold;">Departamento</label>
+            <select name="departamento" id="departamento" style="width: 100%;padding: 0.8rem;margin: 0.5rem 0 1.5rem 0;border:1px solid #cccccc;border-radius: 4px;">
+              <option value="vendas">vendas</option>
+              <option value="suporte">Suporte Técnico</option>
+              <option value="financeiro">Financeiro</option>
+              <option value="susgestão">Sugestões</option>
             </select>
-            <br><br>
-            <label for="mensagem">Mensagem</label>
-            <br>
-            <textarea name="mensagem" id="mensagem" rows="10"></textarea>
-            <br><br>
-            <button type="submit">Enviar Mensagem</button>
-        </form>
-    </section>
-</main>
-
-
-<!-- Rodapé do Site-->
-<footer id="footer">
-    <div>
+            <label for="mensagem" style="font-weight: bold;">Mensagem</label>
+            <br />
+            <textarea name="mensagem" id="mensagem" rows="10" style="width: 100%;padding: 0.8rem;margin: 0.5rem 0 1.5rem 0;border:1px solid #cccccc;border-radius: 4px;"></textarea>
+            <button type="submit" class="botaoPrincipal" style="width: 100%;border: none;cursor: pointer;">Enviar Mensagem</button>
+          </form>
+        </div>
+      </section>
+    </main>
+    <!-- Rodapé do Site-->
+    <footer id="footer">
+      <div>
         <h2>Compasso Muical</h2>
         <p>Desde 2026 conectando pessoas atrevés da musica</p>
-    </div>
-    
-<nav>
-<ul>
-            <li>
-                <a href="#">Início</a>
-            </li>
-            <li>
-                <a href="#">Sobre</a>
-            </li>
-            <li>
-                <a href="#">Produtos</a>
-            </li>
-            <li>
-                <a href="#">Depoimentos</a>
-            </li>
-            <li>
-                <a href="#">Contato</a>
-            </li>
+      </div>
+      <nav>
+        <ul>
+          <li>
+            <a href="#">Início</a>
+          </li>
+          <li>
+            <a href="#">Sobre</a>
+          </li>
+          <li>
+            <a href="#">Produtos</a>
+          </li>
+          <li>
+            <a href="#">Depoimentos</a>
+          </li>
+          <li>
+            <a href="#">Contato</a>
+          </li>
         </ul>
-    </nav>
+      </nav>
 
-    <nav>
+      <nav>
         <h3>Informações</h3>
         <ul>
-        <li>
+          <li>
             <a href="#">termos de uso</a>
-        </li>
-        <li>
+          </li>
+          <li>
             <a href="#">politica de privacidade</a>
-        </li>
-        <li>
+          </li>
+          <li>
             <a href="#">trocas e devoluções</a>
-        </li>
+          </li>
         </ul>
-    </nav>
+      </nav>
 
     <div>
         <h3>Siga-nos</h3>
         <div>
             <a href="#">
-                <img src="instagram.png" alt="Imagem do Instagram" width="30">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/9/95/Instagram_logo_2022.svg" alt="Imagem do Instagram" width="125">
             </a>
             <a href="#">
-                <img src="facebook.png" alt="Imagem do facebook" width="30">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR3_zWgHI9wgg-AyGVJW0MYaXwunloH1-twsg&s" alt="Imagem do facebook" width="125">
             </a>
             <a href="#">
-                <img src="whatsapp.png" alt="Imagem do Whatsapp" width="30">
+                <img src="https://t.ctcdn.com.br/qpEUCT2UXKOK2-JrsqjvFvbd1A4=/i618809.png" alt="Imagem do Whatsapp" width="125">
             </a>
         </div>
     </div>
-    
-    <div>
+      <div>
         <h3>Newsletter</h3>
-        <p>
-            Receba promoções exclusivas no seu e-mail:
-        </p>
+        <p>Receba promoções exclusivas no seu e-mail:</p>
         <form>
-            <input type="email" name="email" id="email" placeholder="Digite seu e-mail">
-            <button type="submit">Assinar</button>
+          <input
+            type="email"
+            name="email"
+            id="email"
+            placeholder="Digite seu e-mail"
+          />
+          <button type="submit">Assinar</button>
         </form>
-    </div>
+      </div>
 
-    <div>
+      <div>
         <p>
-            Copyrigth &copy; 2026 Compasso Musical - Todos os Direitos Reservados. Site
-        Desenvolvido por Paulo vitor
+          Copyrigth &copy;2026 compasso musical - todos os direitos reservados.
+          site desenvolvido por Paulo vitor
         </p>
-    </div>
-</footer>
-</body>
+      </div>
+    </footer>
+  </body>
 </html>
