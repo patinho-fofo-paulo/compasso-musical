@@ -63,40 +63,52 @@
         .linkNav:hover {
             color: #d32f2f;
         }
-        .botaoprincipal {
-            display: inline-block;
-            background-color: #d32f2f;
-            color: #ffffff;
-            padding: 0.8rem 1.5rem;
-            border-radius: 4px;
-            font-weight: 600;
-            margin-top: 1rem;
+
+        .botaoPrincipal {
+        display: inline-block;
+        background-color: #d32f2f;
+        color:aliceblue;
+        padding:0.8rem 1.5rem;
+        border-radius: 4px;
+        font-weight: 1rem;
         }
-        .botaoprincipal:hover {
-            background-color: #a71c1c;
+        
+        .botaoPrincipal:hover {
+            background-color: #9c1313;
             color: #ffffff;
         }
-        .container{
+        .container {
             padding: 4rem 5%;
         }
-        .titulosecao{
+
+        .tituloSecao {
             text-align: center;
             font-size: 2.5rem;
             margin-bottom: 2rem;
         }
-        .gradeProdutos{
+
+        .gradeProdutos {
             display: flex;
             gap: 2rem;
             justify-content: center;
-            flex-wrap: wrap;
+            flex-wrap: wrap
         }
-        .cartaoProduto{
+
+        .cartaoProduto {
             background-color: #ffffff;
             border-radius: 8px;
             padding: 1.5rem;
-            width: 300px;
-            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3)
+            max-width: 500px;
+            box-shadow: 0 10px 10px rgba(0, 0, 0, 0.3);
+            text-align: center;
+            transition: tranform 0.3s ease;
         }
+
+        .cartaoProduto:hover {
+            transform: translateY(-5px);
+        }
+
+            
     </style>
 </head>
 <body>
@@ -129,85 +141,90 @@
 <!-- Conteúdo Principal -->
 <main>
     <!--Seção hero-->
-    <section id="hero" class="seçaoHero" style="background-color: #eceff1;" text-align: center; padding: 5em 2rem;border-bottom: 4px solid #d32f2f;">
-    <h2>O Som da Sua Vida Começa Aqui!</h2>
-    <!-- <p style="font-size: 1.2rem;max-width: 600px; margin:; 0 auto 2rem;auto"> -->
-        Encontre as melhores marcas de bateria, guitarras, saxofones e 
+    <section id="hero" class="class=" style="background-color: #eeeeee; text-align: center; padding: 5rem 2rem;
+    border-bottom: 4px solid #3588d0; ">
+    <h2 tyle="font-size: 3rem;">O Som da Sua Vida Começa Aqui!</h2>
+    <p style="font-size: 1.2rem; max-width: 600px; margin: 0 auto 2rem auto;">
+        Encontre as melhores marcas de bateria, guitarras, saxofones e
         teclados com condições imperdiveis
     </p>
     <img
     src="https://images.unsplash.com/photo-1521547418549-6a31aad7c177" alt="Banda musical que está tocando 
     com os instrumentos da Compasso Musical"
     width="600"
-    style="border-radius: 12px;box-shadow: 0 10px 20 px rgb(0, 0, 0.3);"
-    />
-    <br /><br />
-    <a href="#" class="botaoprincipal" style="font-size: 1.2rem; padding: 1rem 2rem;">ver nossas ofertas</a>
+    style=" border-radius: 12px; box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3);">
+    <br><br>
+    <a href="#" class="botaoPrincipal" style="font-size: 1.2rem; padding: 1rem 2rem;">ver nossas ofertas</a>
     </section>
 
     <!--Seção sobre-->
     <section id="sobre" class="container">
-        <h2 class="titulosecao">Sobre a Compasso Musical.</h2>
-        <div style="max-width: 800px; margin: 0 auto; text-align: 1rem;">
+        <h2 class="tituloSecao">Sobre a Compasso Musical.</h2>
+        <div style="max-width: 800px; margin: 0 auto; text-align: center;">
             <p>
-                Nossa loja nasceu da paixão pela música. Nossa missão é entregar qualidade sonora 
+                Nossa loja nasceu da paixão pela música. Nossa missão é entregar qualidade sonora
                 tanto para quem está aprendendo os primeiros acordes quanto para músicos profissionais.
             </p>
-            <ul class="text-align: left; display: inline-block; margin-top:1rem">
-                <li style="margin-bottom: 0.5%;">Todos os instrumentos são revisados por nossa equipe técnica.</li>
-                <li style="margin-bottom: 0.5%;">Garantia estendida de fábrica.</li>
-                <li style="margin-bottom: 0.5%;">Suporte e atendimento feito por músicos reais.</li>
+            <ul style="text-align: left; display: inline-inblock; margin-top: 1rem;">
+                <li style="margin-bottom: 0.5rem;">Todos os instrumentos são revisados por nossa equipe técnica.</li>
+                <li style="margin-bottom: 0.5rem;">Garantia estendida de fábrica.</li>
+                <li style="margin-bottom: 0.5rem;">Suporte e atendimento feito por músicos reais.</li>
             </ul>
         </div>
     </section>
+
     <!--Produtos-->
     <section id="produtos" class="container" style="background-color: #eeeeee;">
-        <h2 class="titulosecao">Catálogo de instrumentos.</h2>
+        <h2 class="tituloSecao">Catálogo de instrumentos.</h2>
         <div class="gradeProdutos">
-            <article class="cartaoProdutos">
+            <article class="cartaoProduto">
                 <h3 class="nomeProduto">Guitarra Elétrica Stratocaster.</h3>
                 <img src="https://images.unsplash.com/photo-1564186763535-ebb21ef5277f" alt="Guitarra Elétrica Stratocaster"
                 width="300"
-            >
+                style="border-radius: 4px;
+                margin-bottom: 1rem;"
+                />
             <p>
                 <strong>Marca:</strong> Fender
             </p>
             <p>Guitarra clássica de alta performancel, ideal para rock e blues.</p>
-            <p><em>Preço: R$ 3.500,00</em></p>
-            <a href="#">Adicionar ao Carrinho</a>
+            <p style="color: #d32f2f; font-weight: bold; font-size: 1.2rem;"><em>Preço: R$ 3.500,00</em></p>
+            <a href="#" class="botaoPrincipal">Adicionar ao Carrinho</a>
             </article>
     
-            <article>
-                <h3>Bateria Acústica Profissonal.</h3>
+            <article class="cartaoProduto">
+                <h3 class="nomeProduto">Bateria Acústica Profissonal.</h3>
                 <img src="https://images.unsplash.com/photo-1738236110252-9230405cd14f" alt="Bateria Acústica Profissonal"
                 width="300"
+                 style="border-radius: 4px;
+                margin-bottom: 1rem;"
             >
             <p>
                 <strong>Marca:</strong> Pearl
             </p>
             <p>Kit com bumbo, caixa, tons, pratos, ferragens e pedal. Som incorpado.</p>
-            <p><em>Preço: R$ 2.500,00</em></p>
-            <a href="#">Adicionar ao Carrinho</a>
+            <p style="color: #d32f2f; font-weight: bold; font-size: 1.2rem;"><em>Preço: R$ 25.000,00</em></p>
+            <a href="#" class="botaoPrincipal">Adicionar ao Carrinho</a>
             </article>
         </div>
     </section>
 
-    <!--Seção Depoimentos-->
-    <section id="depoimentos">
-        <h2>O que nossos clientes dizem</h2>
-        <blockquote>
+<!---Seção depoimentos-->
+            <section id="depoimentos" class="container">
+                <h2 class="tituloSecao">O que nossos Clientes Dizes</h2>
+                <blockquote style="background: #ffffff; padding: 2rem; border-left: 5px solid #d32f2f;box-shadow: 0 2px 5px rgba(0, 0, 0, 0.3);">
             <p>
                 "A bateria chegou super rápido aqui em Cuiabá e perfeitamente embalada. O som 
                 é incrível."
             </p>
-            <footer><cite>-enzo geovane</cite></footer>
+            <footer style="margin-top: 1rem; font-weight: bold";><cite>-eliel</cite></footer>
         </blockquote>
         <br>
-        <blockquote>
+        <blockquote style="background: #ffffff; padding: 2rem; border-left: 5px solid #d32f2f;box-shadow: 0 2px 5px rgba(0, 0, 0, 0.3);">
             <p>
-                "gostaria de dizer que fui muito bem atendido na loja."
+                "Gostaria de formalizar o recebimento da guitarra, adquirida recentemente em seu estabelecimento.É com satisfação que informo que o instrumento foi entregue em perfeitas condições, apresentando integridade estrutural e estética impecáveis
             </p>
-            <footer>- <cite>wamderson timoteo</cite></footer>
+            <footer style="margin-top: 1rem; font-weight: bold";>-<cite>Ricardo</cite></footer>
         </blockquote>
     </section>
     <!--Seção Contato-->
@@ -218,7 +235,7 @@
         </p>
         <address>
             <p>
-                <strong>Loja Física: </strong>shopping do camelõ
+                <strong>Loja Física: </strong>Jardim Itália, Cuiabá - MT
             </p>
         </address>
         <form action="#">
@@ -295,13 +312,13 @@
         <h3>Siga-nos</h3>
         <div>
             <a href="#">
-                <img src="https://upload.wikimedia.org/wikipedia/commons/9/95/Instagram_logo_2022.svg" alt="Imagem do Instagram" width="120">
+                <img src="instagram.png" alt="Imagem do Instagram" width="30">
             </a>
             <a href="#">
-                <img src="https://upload.wikimedia.org/wikipedia/commons/c/cd/Facebook_logo_%28square%29.png" alt="Imagem do facebook" width="120">
+                <img src="facebook.png" alt="Imagem do facebook" width="30">
             </a>
             <a href="#">
-                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQmductGj2j9fClpopyWNyeb0VWKwrBRNcKjA&s" alt="Imagem do Whatsapp" width="120">
+                <img src="whatsapp.png" alt="Imagem do Whatsapp" width="30">
             </a>
         </div>
     </div>
@@ -320,7 +337,7 @@
     <div>
         <p>
             Copyrigth &copy; 2026 Compasso Musical - Todos os Direitos Reservados. Site
-        Desenvolvido por paulo vitor
+        Desenvolvido por Paulo vitor
         </p>
     </div>
 </footer>
