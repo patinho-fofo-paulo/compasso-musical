@@ -105,6 +105,19 @@
       .cartaoProduto :hover{
         transform: translateY(-5px);
     }
+    .rodapePrincipal {
+      background-color: #1a1a1a;
+      color: #ffffff;
+      padding: 3rem 5%;
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 2rem;
+    }
+    .rodapePrincipal h2,
+    .rodapePrincipal h3 {
+      color: #ffffff;
+    }
     </style>
   </head>
   <body>
@@ -209,7 +222,7 @@
                 Kit com bumbo, caixa, tons, pratos, ferragens e pedal. Som
                 incorpado.
               </p>
-              <p><em>Preço: R$ 25.000,00</em></p>
+              <p style="color: #d32f2f;font-weight: bold;font-size: 1.2rem;"><em>Preço: R$ 2.500,00</em></p>
               <a href="#" class="botaoPrincipal">Adicionar ao Carrinho</a>
             </article>
         </div>
@@ -282,75 +295,75 @@
       </section>
     </main>
     <!-- Rodapé do Site-->
-    <footer id="footer">
-      <div>
-        <h2>Compasso Muical</h2>
-        <p>Desde 2026 conectando pessoas atrevés da musica</p>
+    <footer id="footer" class="rodapePrincipal">
+      <div style="flex: 1; min-width: 250px;">
+        <h2 class="nomeLogo">Compasso Muical</h2>
+        <p>Desde 2024 entregando o melhor som para os músicos de todo o Brasil.</p>
       </div>
-      <nav>
-        <ul>
+      <nav style="flex: 1; min-width: 150px;">
+        <h3 style="border-bottom: #d32f2f 2px solid;padding-bottom: 0.5rem display: block;">mapa do site</h3>
+          <ul style="margin-top: 1rem;line-height: 2;">
           <li>
-            <a href="#">Início</a>
+            <a href="#" class="linkNav">inicio</a>
+          </li>
+          <a href="#" class="linkNav">Sobre</a>
+          <li>
+            <a href="#" class="linkNav">Produtos</a>
           </li>
           <li>
-            <a href="#">Sobre</a>
+            <a href="#" class="linkNav">Depoimentos</a>
           </li>
           <li>
-            <a href="#">Produtos</a>
-          </li>
-          <li>
-            <a href="#">Depoimentos</a>
-          </li>
-          <li>
-            <a href="#">Contato</a>
-          </li>
-        </ul>
-      </nav>
-
-      <nav>
-        <h3>Informações</h3>
-        <ul>
-          <li>
-            <a href="#">termos de uso</a>
-          </li>
-          <li>
-            <a href="#">politica de privacidade</a>
-          </li>
-          <li>
-            <a href="#">trocas e devoluções</a>
+            <a href="#" class="linkNav">Contato</a>
           </li>
         </ul>
       </nav>
 
-    <div>
-        <h3>Siga-nos</h3>
-        <div>
+      <nav style="flex: 1; min-width: 150px;">
+        <h3 style="border-bottom: #d32f2f 2px solid;padding-bottom: 0.5rem display block;">Informações</h3>
+        <ul style="margin-top: 1rem;line-height: 2;">
+          <li>
+            <a href="#" class="linkNav">termos de uso</a>
+          </li>
+          <li>
+            <a href="#" class="linkNav">politica de privacidade</a>
+          </li>
+          <li>
+            <a href="#" class="linkNav">trocas e devoluções</a>
+          </li>
+        </ul>
+      </nav>
+
+    <div style="flex: 1; min-width: 150px;">
+        <h3 style="border-bottom: #d32f2f 2px solid;padding-bottom: 0.5rem display block">Siga-nos</h3>
+        <div style="display: flex; gap: 1rem; margin-top: 1rem;">
             <a href="#">
-                <img src="https://upload.wikimedia.org/wikipedia/commons/9/95/Instagram_logo_2022.svg" alt="Imagem do Instagram" width="125">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/9/95/Instagram_logo_2022.svg" alt="Imagem do Instagram" width="60">
             </a>
             <a href="#">
-                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR3_zWgHI9wgg-AyGVJW0MYaXwunloH1-twsg&s" alt="Imagem do facebook" width="125">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR3_zWgHI9wgg-AyGVJW0MYaXwunloH1-twsg&s" alt="Imagem do facebook" width="60">
             </a>
             <a href="#">
-                <img src="https://t.ctcdn.com.br/qpEUCT2UXKOK2-JrsqjvFvbd1A4=/i618809.png" alt="Imagem do Whatsapp" width="125">
+                <img src="https://t.ctcdn.com.br/qpEUCT2UXKOK2-JrsqjvFvbd1A4=/i618809.png" alt="Imagem do Whatsapp" width="60">
             </a>
         </div>
     </div>
-      <div>
-        <h3>Newsletter</h3>
-        <p>Receba promoções exclusivas no seu e-mail:</p>
-        <form>
+      <div style="flex: 1; min-width: 250px;">
+        <h3 style="border-bottom: #d32f2f 2px solid;padding-bottom: 0.5rem display block">Newsletter</h3>
+        <p style="margin-top: 1rem;">Receba promoções exclusivas no seu e-mail:</p>
+        <form style="display:flex;margin-top: 1rem;">
           <input
             type="email"
             name="email"
             id="email"
             placeholder="Digite seu e-mail"
+            styler="0.8rem;border:4px 0 0 4px;outiline: none;widht: 70%;"
           />
-          <button type="submit">Assinar</button>
+          <button type="submit" class="botaoPrincipal" style="margin-top: 0;border-radius: 0 4px 4px 0;border: none;cursor: pointer;">Assinar</button>
         </form>
       </div>
 
-      <div>
+      <div style="width: 100%; text-align: center; margin-top: 2rem;border-top: 1px solid #333333;padding-top: 1rem;">
         <p>
           Copyrigth &copy;2026 compasso musical - todos os direitos reservados.
           site desenvolvido por Paulo vitor
